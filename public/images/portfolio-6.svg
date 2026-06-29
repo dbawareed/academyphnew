@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="p6g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.05"/>
+    </linearGradient>
+    <pattern id="p6dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="2" fill="rgba(99,102,241,0.06)"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#0a0a0a"/>
+  <rect width="800" height="600" fill="url(#p6dots)"/>
+  <rect x="100" y="80" width="280" height="440" rx="20" fill="url(#p6g1)" stroke="rgba(99,102,241,0.18)" stroke-width="1"/>
+  <rect x="420" y="80" width="280" height="200" rx="20" fill="url(#p6g1)" stroke="rgba(99,102,241,0.18)" stroke-width="1"/>
+  <rect x="420" y="320" width="280" height="200" rx="20" fill="url(#p6g1)" stroke="rgba(99,102,241,0.18)" stroke-width="1"/>
+  <circle cx="240" cy="300" r="70" fill="none" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+  <circle cx="240" cy="300" r="35" fill="rgba(99,102,241,0.06)"/>
+  <circle cx="560" cy="180" r="50" fill="none" stroke="rgba(168,85,247,0.15)" stroke-width="1"/>
+  <circle cx="560" cy="420" r="50" fill="none" stroke="rgba(168,85,247,0.15)" stroke-width="1"/>
+</svg>

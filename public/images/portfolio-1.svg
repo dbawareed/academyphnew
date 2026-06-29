@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="p1g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="p1g2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0a0a0a"/>
+  <rect x="60" y="60" width="320" height="480" rx="24" fill="url(#p1g1)" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <rect x="420" y="60" width="320" height="220" rx="16" fill="url(#p1g2)" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+  <rect x="420" y="320" width="320" height="220" rx="16" fill="url(#p1g2)" stroke="rgba(99,102,241,0.15)" stroke-width="1"/>
+  <circle cx="200" cy="300" r="80" fill="none" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <circle cx="200" cy="300" r="40" fill="rgba(99,102,241,0.08)"/>
+  <line x1="60" y1="540" x2="380" y2="540" stroke="rgba(99,102,241,0.15)" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>
